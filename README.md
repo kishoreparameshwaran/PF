@@ -78,7 +78,7 @@ npx serve .
 
 ---
 
-## ☁️ Deployment
+##  Deployment
 
 The site is deployed on **Netlify**. With the repository linked, every push to the `main` branch redeploys the site automatically.
 
@@ -91,7 +91,7 @@ The site is deployed on **Netlify**. With the repository linked, every push to t
 
 ---
 
-## 📬 Connect With Me
+##  Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kishore-parameshwaran-730ba63a8/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:12kishore47@gmail.com)
@@ -100,7 +100,7 @@ The site is deployed on **Netlify**. With the repository linked, every push to t
 
 ---
 
-## 📄 Copyright
+##  Copyright
 
 © 2026 Kishore Parameshwaran. All rights reserved.
 
