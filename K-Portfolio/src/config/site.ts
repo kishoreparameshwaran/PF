@@ -79,7 +79,7 @@ export const site = {
       { label: 'CapCut', short: 'Cc', src: '/assets/skills/capcut.svg', scale: 1 },
       { label: 'Figma', short: 'Fg', src: '/assets/skills/figma.png', scale: 0.96 },
       { label: 'Claude', short: 'Cl', src: '/assets/skills/claude.png', scale: 1 },
-      { label: 'Procreate', short: 'Pc', src: '/assets/skills/procreate.png', scale: 1 },
+      { label: 'Procreate', short: 'Pc', src: '/assets/skills/procreate.svg', scale: 1 },
       { label: 'Blender', short: 'Bl', src: '/assets/skills/blender.png', scale: 1.06 },
     ] as { label: string; short: string; src: string | null; scale: number }[],
   },
