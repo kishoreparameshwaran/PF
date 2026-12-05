@@ -1,4 +1,4 @@
-# KISHORE — Portfolio 2026
+# KISHORE PARAMESHWARAN — PORTFOLIO '26
 
 > Web Designer / Prompt Engineer
 
